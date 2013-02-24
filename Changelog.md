@@ -1,5 +1,5 @@
 # Spry framework for Ajax Change Log
-<p>This document contains information regarding changes that have been made to the Spry framework from one release to another. See the <a href="https://github.com/adobe/Spry/Readme.md">Spry Readme</a> for general information regarding this technology. </p>
+<p>This document contains information regarding changes that have been made to the Spry framework from one release to another. See the <a href="https://github.com/adobe/Spry/blob/master/README.md">Spry Readme</a> for general information regarding this technology. </p>
 <h3>Changes for Spry 1.6.1 - 2008/02/23</h3>
 <ul>
        <li>Data
