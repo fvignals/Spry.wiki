@@ -8,55 +8,6 @@ The default HTML code for the Accordion widget comprises an outer div tag that c
 
 The script tag in the head of the document defines all of the JavaScript functions related to the Accordion widget. The script tag after the Accordion widget code creates a JavaScript object that makes the accordion interactive. Following is the HTML code for an Accordion widget:
 
-`<head>
-     ...
-	<!--Link the CSS style  sheet that styles the accordion-->
-	<link href="SpryAssets/SpryAccordion.css" rel="stylesheet" type="text/css" />
-	<!--Link the Spry Accordion JavaScript library-->
-	<script src="SpryAssets/SpryAccordion.js" type="text/javascript"></script>
-    </head>
-    <body>
-	<!--Create the Accordion widget and assign classes to each element-->
-	<div id="Accordion1" class="Accordion">
-		<div class="AccordionPanel">
-			<div class="AccordionPanelTab">Panel 1</div>
-			<div class="AccordionPanelContent">
-				Panel 1 Content<br/>
-				Panel 1 Content<br/>
-				Panel 1 Content<br/>
-			</div>
-		</div>
-		<div class="AccordionPanel">
-			<div class="AccordionPanelTab">Panel 2</div>
-			<div class="AccordionPanelContent">
-				Panel 2 Content<br/>
-				Panel 2 Content<br/>
-				Panel 2 Content<br/>
-			</div>
-		</div>
-		<div class="AccordionPanel">
-			<div class="AccordionPanelTab">Panel 3</div>
-			<div class="AccordionPanelContent">
-				Panel 3 Content<br/>
-				Panel 3 Content<br/>
-				Panel 3 Content<br/>
-			</div>
-		</div>
-		<div class="AccordionPanel">
-			<div class="AccordionPanelTab">Panel 4</div>
-			<div class="AccordionPanelContent">
-				Panel 4 Content<br/>
-				Panel 4 Content<br/>
-				Panel 4 Content<br/>
-			</div>
-		</div>
-	</div>
-    <!--Initialize the Accordion widget object-->
-    <script type="text/javascript">
-	var Acc1 = new Spry.Widget.Accordion("Accordion1");
-    </script>
-    </body>`
-
     `<head>
      ...
 	<!--Link the CSS style  sheet that styles the accordion-->
